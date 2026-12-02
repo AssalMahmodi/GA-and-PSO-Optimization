@@ -1,0 +1,4 @@
+numpy>=1.23
+matplotlib>=3.6
+openpyxl>=3.0   # only needed to read/write results/CI-ga.xlsx
+pytest>=7.0     # only needed to run the test suite
